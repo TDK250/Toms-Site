@@ -36,58 +36,130 @@ title: Professional
         <p class="institution">University of Victoria | <span class="date">Class of 2023</span> <span class="gpa-highlight">81.4% average</span></p>
       </div>
     </div>
-    
+
     <div class="highlights">
       <!-- 1. International -->
-      <div class="highlight-item">
-        <div class="highlight-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
-        </div>
+      <details class="highlight-item">
+        <summary class="highlight-header">
+          <div class="highlight-icon-logo">
+            <img src="{{ site.baseurl }}/assets/images/Seoul_national_university_emblem.svg.png" alt="Seoul National University" class="exchange-logo" onerror="this.parentElement.style.display='none'">
+          </div>
+          <div class="highlight-title-group">
+            <h4>International Experience</h4>
+            <span class="highlight-meta">Seoul National University &middot; 4 courses</span>
+          </div>
+          <svg class="highlight-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
+        </summary>
         <div class="highlight-content">
-          <strong>International Experience:</strong> Studied abroad in Seoul, South Korea (Seoul National University). <br>
-          <strong>Courses:</strong> Foreign Direct Investment, Digital Economics, Investments, Governance and Markets.
+          <p>Studied abroad in Seoul, South Korea at Seoul National University.</p>
+          <div class="course-tags">
+            <span class="course-tag">Foreign Direct Investment</span>
+            <span class="course-tag">Digital Economics</span>
+            <span class="course-tag">Investments</span>
+            <span class="course-tag">Governance and Markets</span>
+          </div>
         </div>
-      </div>
+      </details>
 
       <!-- 2. Leadership & Activities -->
       <div class="highlight-item">
-        <div class="highlight-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="var(--accent)"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+        <div class="highlight-header">
+          <div class="highlight-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="var(--accent)"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+          </div>
+          <h4>Leadership & Activities</h4>
         </div>
         <div class="highlight-content">
-          <strong>Leadership & Activities:</strong>
-          <ul style="margin: 0.5rem 0 0 1.2rem; padding: 0; list-style-type: disc;">
-            <li><strong>Student Senator:</strong> Elected Commerce representative; served on Senate Committee on Appeals</li>
-            <li><strong>Consulting Director:</strong> Project managed three paid consultation projects</li>
+          <ul>
+            <li><strong>Student Senator</strong> — Elected Commerce representative; served on Senate Committee on Appeals</li>
+            <li><strong>Consulting Director</strong> — Project managed three paid consultation projects</li>
           </ul>
         </div>
       </div>
-      
+
       <!-- 3. Awards & Honours -->
       <div class="highlight-item">
-        <div class="highlight-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <div class="highlight-header">
+          <div class="highlight-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          </div>
+          <h4>Awards & Honours</h4>
         </div>
         <div class="highlight-content">
-            <strong>Awards & Honours:</strong>
-            <ul style="margin: 0.5rem 0 0 1.2rem; padding: 0; list-style-type: disc;">
-              <li><strong>Entrepreneurship Pilot:</strong> Selected for "fast track" specialization</li>
-              <li><strong>Moon Patrol Audet Award:</strong> Excellence in business studies</li>
-              <li><strong>Saber Blitz Case Comp:</strong> 2nd Place</li>
-              <li><strong>Entrance Scholarship:</strong> Academic excellence</li>
-            </ul>
+          <ul>
+            <li><strong>Entrepreneurship Pilot</strong> — Selected for "fast track" specialization</li>
+            <li><strong>Moon Patrol Audet Award</strong> — Excellence in business studies</li>
+            <li><strong>Saber Blitz Case Comp</strong> — 2nd Place</li>
+            <li><strong>Entrance Scholarship</strong> — Academic excellence</li>
+          </ul>
         </div>
       </div>
-      
+
       <!-- 4. Coursework -->
-      <div class="highlight-item">
-        <div class="highlight-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="var(--accent)"><path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-1 9H9V9h10v2zm-4 4H9v-2h6v2zm4-8H9V5h10v2z"/></svg>
-        </div>
+      <details class="highlight-item highlight-item-wide">
+        <summary class="highlight-header">
+          <div class="highlight-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="var(--accent)"><path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-1 9H9V9h10v2zm-4 4H9v-2h6v2zm4-8H9V5h10v2z"/></svg>
+          </div>
+          <div class="highlight-title-group">
+            <h4>Selected Coursework</h4>
+            <span class="highlight-meta">24 courses across 5 areas</span>
+          </div>
+          <svg class="highlight-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
+        </summary>
         <div class="highlight-content">
-          <strong>Selected Coursework:</strong> Accounting (Financial & Managerial), Finance, Economics (Micro & Macro), Operations Management, Marketing, International Business, Business Law, Business and Sustainability, People and Organizations, Information Systems, Computer Science, Finite Mathematics, Statistics for Business, Psychology, Sociology, Anthropology, Political Science (Canadian and International), Global Development, Epistemology, Language and Thought, English, Intensive Chinese, Public Speaking 
+          <div class="course-group">
+            <h5>Business & Finance</h5>
+            <div class="course-tags">
+              <span class="course-tag">Financial Accounting</span>
+              <span class="course-tag">Managerial Accounting</span>
+              <span class="course-tag">Finance</span>
+              <span class="course-tag">Operations Management</span>
+              <span class="course-tag">Marketing</span>
+              <span class="course-tag">International Business</span>
+              <span class="course-tag">Business Law</span>
+              <span class="course-tag">Business and Sustainability</span>
+              <span class="course-tag">People and Organizations</span>
+              <span class="course-tag">Information Systems</span>
+            </div>
+          </div>
+          <div class="course-group">
+            <h5>Economics</h5>
+            <div class="course-tags">
+              <span class="course-tag">Microeconomics</span>
+              <span class="course-tag">Macroeconomics</span>
+            </div>
+          </div>
+          <div class="course-group">
+            <h5>Quantitative & Computing</h5>
+            <div class="course-tags">
+              <span class="course-tag">Finite Mathematics</span>
+              <span class="course-tag">Statistics for Business</span>
+              <span class="course-tag">Computer Science</span>
+            </div>
+          </div>
+          <div class="course-group">
+            <h5>Humanities & Social Science</h5>
+            <div class="course-tags">
+              <span class="course-tag">Psychology</span>
+              <span class="course-tag">Sociology</span>
+              <span class="course-tag">Anthropology</span>
+              <span class="course-tag">Political Science (Canadian and International)</span>
+              <span class="course-tag">Global Development</span>
+              <span class="course-tag">Epistemology</span>
+              <span class="course-tag">Language and Thought</span>
+            </div>
+          </div>
+          <div class="course-group">
+            <h5>Language & Communication</h5>
+            <div class="course-tags">
+              <span class="course-tag">English</span>
+              <span class="course-tag">Intensive Chinese</span>
+              <span class="course-tag">Public Speaking</span>
+            </div>
+          </div>
         </div>
-      </div>
+      </details>
     </div>
   </div>
 </div>
@@ -96,7 +168,7 @@ title: Professional
 
 <div class="experience-carousel-container">
   <div class="experience-carousel" id="experienceCarousel">
-    
+
     <div class="experience-card">
       <div class="card-date">Jan 2025 - Jul 2026</div>
       <div class="logo-circle">
@@ -311,7 +383,7 @@ title: Professional
     </div>
 
   </div>
-  
+
   <div class="carousel-scroll-hint">
     <span>← Scroll to explore all experience →</span>
   </div>
@@ -322,7 +394,7 @@ title: Professional
 
 <div class="experience-carousel-container">
   <div class="experience-carousel" id="combinedCarousel">
-    
+
     <div class="experience-card">
       <div class="card-date">Jan 2026 - Present</div>
       <div class="logo-circle">
@@ -349,7 +421,7 @@ title: Professional
           <li>Smart reminders for regular skin checks</li>
         </ul>
         <p style="margin-top: 0.5rem;"><strong>Technologies:</strong> Next.js, Three.js, Dexie.js, Capacitor</p>
-        
+
         <div style="margin-top: 1.5rem; text-align: center;">
           <a href="https://tdk250.github.io/track-a-mole/" target="_blank" class="btn btn-primary" style="width: 100%;">Visit Live Site</a>
         </div>
@@ -383,7 +455,7 @@ title: Professional
     </div>
 
   </div>
-  
+
   <div class="carousel-scroll-hint" id="combinedScrollHint" style="display: none;">
     <span>← Scroll to explore projects & leadership →</span>
   </div>
@@ -466,7 +538,7 @@ function scrollCombinedCarousel(direction) {
 function checkScrollNeeded() {
   const combinedCarousel = document.getElementById('combinedCarousel');
   const combinedScrollHint = document.getElementById('combinedScrollHint');
-  
+
   if (window.innerWidth > 768) {
     if (combinedCarousel && combinedScrollHint) {
       if (combinedCarousel.scrollWidth > combinedCarousel.clientWidth) {
@@ -489,12 +561,12 @@ window.addEventListener('resize', checkScrollNeeded);
 function addDragAndSwipeSupport(carouselId) {
   const carousel = document.getElementById(carouselId);
   if (!carousel) return;
-  
+
   let isDown = false;
   let startX = 0;
   let scrollLeft = 0;
   let isDragging = false;
-  
+
   // Mouse Drag Support
   let scrollRafId = null;
 
@@ -514,14 +586,14 @@ function addDragAndSwipeSupport(carouselId) {
     if (Math.abs(walk) > 5) {
       isDragging = true;
       e.preventDefault(); // Stop browser text selection/scrolling
-      
+
       if (!scrollRafId) {
         scrollRafId = requestAnimationFrame(() => {
           carousel.scrollLeft = scrollLeft - walk;
           scrollRafId = null;
         });
       }
-      
+
       carousel.style.cursor = 'grabbing';
       window.getSelection().removeAllRanges();
     }
@@ -676,26 +748,199 @@ addDragAndSwipeSupport('combinedCarousel');
   background: var(--bg-primary);
   border-radius: 0.5rem;
   border: 1px solid var(--border);
-  transition: transform 0.3s ease;
+  transition: transform 0.3s ease, border-color 0.3s ease;
   display: flex;
-  gap: 1rem;
-  align-items: flex-start;
+  flex-direction: column;
   height: 100%; /* Ensure equal height in grid */
 }
 
-.highlight-icon {
-  width: 28px;
-  height: 28px;
+.highlight-item:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+}
+
+.highlight-item-wide {
+  grid-column: 1 / -1;
+}
+
+/* Native <details>/<summary> drive the click-to-expand cards.
+   Reset default disclosure styling so it matches the page. */
+details.highlight-item {
+  padding: 0;
+  overflow: hidden;
+}
+
+details.highlight-item > .highlight-content {
+  padding: 0 1.5rem 1.5rem 1.5rem;
+}
+
+.highlight-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+/* Non-collapsible cards (Leadership, Awards) keep the header inline,
+   just with bottom margin instead of a summary's own padding */
+div.highlight-item > .highlight-header {
+  padding: 0;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+}
+
+div.highlight-item > .highlight-content {
+  padding: 0;
+}
+
+summary.highlight-header {
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+  transition: background 0.2s ease;
+}
+
+summary.highlight-header::-webkit-details-marker {
+  display: none;
+}
+
+summary.highlight-header:hover {
+  background: var(--bg-secondary);
+}
+
+summary.highlight-header:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.highlight-header h4 {
+  margin: 0;
+  font-size: 1.05rem;
+  color: var(--text-primary);
+}
+
+.highlight-title-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.highlight-meta {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.highlight-chevron {
+  width: 20px;
+  height: 20px;
   flex-shrink: 0;
-  padding-top: 0.1rem;
+  color: var(--text-secondary);
+  transition: transform 0.25s ease;
+}
+
+details[open] > summary .highlight-chevron {
+  transform: rotate(180deg);
+  color: var(--accent);
+}
+
+.highlight-icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.highlight-icon-logo {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: white;
+  border: 2px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+  padding: 0.2rem;
+}
+
+.exchange-logo {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
 }
 
 .highlight-content {
   flex: 1;
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  line-height: 1.5;
 }
 
-.highlight-item:hover {
-  transform: translateY(-1px);
+details.highlight-item .highlight-content {
+  animation: highlight-reveal 0.25s ease;
+}
+
+@keyframes highlight-reveal {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.course-group {
+  margin-bottom: 1.1rem;
+}
+
+.course-group:last-child {
+  margin-bottom: 0;
+}
+
+.course-group h5 {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.highlight-content p {
+  margin: 0;
+}
+
+.highlight-content ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  list-style-type: disc;
+}
+
+.highlight-content li {
+  margin-bottom: 0.6rem;
+}
+
+.highlight-content li:last-child {
+  margin-bottom: 0;
+}
+
+.highlight-content li strong {
+  color: var(--text-primary);
+}
+
+.course-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.course-tag {
+  font-size: 0.8rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: 1rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  white-space: nowrap;
 }
 
 /* Experience Cards - Dynamic width based on content */
@@ -1064,21 +1309,21 @@ addDragAndSwipeSupport('combinedCarousel');
   .experience-card {
     width: 280px; /* Smaller fixed width on mobile */
   }
-  
+
   .carousel-nav {
     flex-direction: column;
     gap: 0.5rem;
   }
-  
+
   .accomplishments-grid {
     grid-template-columns: 1fr;
   }
-  
+
   .cta-buttons {
     flex-direction: column;
     align-items: center;
   }
-  
+
   .btn {
     width: 100%;
     max-width: 250px;
@@ -1089,7 +1334,7 @@ addDragAndSwipeSupport('combinedCarousel');
   .experience-card {
     width: 250px; /* Even smaller fixed width on small mobile */
   }
-  
+
   .career-profile, .degree-info {
     padding: 1.5rem;
   }
