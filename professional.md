@@ -39,7 +39,7 @@ title: Professional
 
     <div class="highlights">
       <!-- 1. International -->
-      <details class="highlight-item">
+      <details class="highlight-item highlight-item-wide">
         <summary class="highlight-header">
           <div class="highlight-icon-logo">
             <img src="{{ site.baseurl }}/assets/images/Seoul_national_university_emblem.svg.png" alt="Seoul National University" class="exchange-logo" onerror="this.parentElement.style.display='none'">
@@ -220,7 +220,7 @@ title: Professional
     </div>
 
     <div class="experience-card">
-      <div class="card-date">Jul 2023 - Mar 2024</div>
+      <div class="card-date">Jul 2022 - Mar 2024</div>
       <div class="logo-circle">
         <img src="{{ site.baseurl }}/assets/images/uvic-logo.png" alt="University of Victoria" class="company-logo" onerror="this.parentElement.style.display='none'">
       </div>
@@ -735,6 +735,7 @@ addDragAndSwipeSupport('combinedCarousel');
   grid-template-columns: 1fr;
   gap: 1.5rem;
   margin-top: 1.5rem;
+  align-items: start;
 }
 
 @media (min-width: 768px) {
@@ -751,7 +752,6 @@ addDragAndSwipeSupport('combinedCarousel');
   transition: transform 0.3s ease, border-color 0.3s ease;
   display: flex;
   flex-direction: column;
-  height: 100%; /* Ensure equal height in grid */
 }
 
 .highlight-item:hover {
@@ -876,15 +876,6 @@ details[open] > summary .highlight-chevron {
   color: var(--text-secondary);
   font-size: 0.92rem;
   line-height: 1.5;
-}
-
-details.highlight-item .highlight-content {
-  animation: highlight-reveal 0.25s ease;
-}
-
-@keyframes highlight-reveal {
-  from { opacity: 0; }
-  to { opacity: 1; }
 }
 
 .course-group {
