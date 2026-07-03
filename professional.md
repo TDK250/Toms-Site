@@ -2,7 +2,7 @@
 layout: default
 title: Professional
 ---
-
+ 
 <div class="professional-header">
   <h1>Professional Experience</h1>
   <div class="career-profile">
@@ -10,9 +10,8 @@ title: Professional
     <p>Dalhousie University law student (JD Class of 2029) and award-winning University of Victoria Commerce and Entrepreneurship graduate. Experienced in working in a financial and leadership capacity for organizations supporting vulnerable clients, with demonstrated expertise in project management, board governance, and digital strategy.</p>
   </div>
 </div>
-
 ## Education
-
+ 
 <div class="education-section">
   <div class="degree-info">
     <div class="degree-header">
@@ -25,7 +24,6 @@ title: Professional
       </div>
     </div>
   </div>
-
   <div class="degree-info">
     <div class="degree-header">
       <div class="degree-logo">
@@ -36,7 +34,6 @@ title: Professional
         <p class="institution">University of Victoria | <span class="date">Class of 2023</span> <span class="gpa-highlight">81.4% average</span></p>
       </div>
     </div>
-
     <div class="highlights">
       <!-- 1. International -->
       <details class="highlight-item highlight-item-wide">
@@ -60,9 +57,9 @@ title: Professional
           </div>
         </div>
       </details>
-
+ 
       <!-- 2. Leadership & Activities -->
-      <div class="highlight-item">
+      <div class="highlight-item highlight-item-wide">
         <div class="highlight-header">
           <div class="highlight-icon">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="var(--accent)"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
@@ -82,9 +79,9 @@ title: Professional
           </div>
         </div>
       </div>
-
+ 
       <!-- 3. Awards & Honours -->
-      <div class="highlight-item">
+      <div class="highlight-item highlight-item-wide">
         <div class="highlight-header">
           <div class="highlight-icon">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="var(--accent)"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
@@ -112,7 +109,7 @@ title: Professional
           </div>
         </div>
       </div>
-
+ 
       <!-- 4. Coursework -->
       <details class="highlight-item highlight-item-wide">
         <summary class="highlight-header">
