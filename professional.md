@@ -46,12 +46,12 @@ title: Professional
           </div>
           <div class="highlight-title-group">
             <h4>International Experience</h4>
-            <span class="highlight-meta">Seoul National University &middot; 4 courses</span>
+            <span class="highlight-meta">Seoul National University &middot; Sep&ndash;Dec 2022 &middot; 4 courses</span>
           </div>
           <svg class="highlight-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </summary>
         <div class="highlight-content">
-          <p>Studied abroad in Seoul, South Korea at Seoul National University.</p>
+          <p>Studied abroad in Seoul, South Korea at Seoul National University from September to December 2022.</p>
           <div class="course-tags">
             <span class="course-tag">Foreign Direct Investment</span>
             <span class="course-tag">Digital Economics</span>
@@ -70,10 +70,16 @@ title: Professional
           <h4>Leadership & Activities</h4>
         </div>
         <div class="highlight-content">
-          <ul>
-            <li><strong>Student Senator</strong> — Elected Commerce representative; served on Senate Committee on Appeals</li>
-            <li><strong>Consulting Director</strong> — Project managed three paid consultation projects</li>
-          </ul>
+          <div class="mini-card-row mini-card-row-2">
+            <div class="mini-card">
+              <div class="mini-card-title">Student Senator</div>
+              <div class="mini-card-desc">Elected Commerce representative; served on Senate Committee on Appeals</div>
+            </div>
+            <div class="mini-card">
+              <div class="mini-card-title">Consulting Director</div>
+              <div class="mini-card-desc">Project managed three paid consultation projects</div>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -86,12 +92,24 @@ title: Professional
           <h4>Awards & Honours</h4>
         </div>
         <div class="highlight-content">
-          <ul>
-            <li><strong>Entrepreneurship Pilot</strong> — Selected for "fast track" specialization</li>
-            <li><strong>Moon Patrol Audet Award</strong> — Excellence in business studies</li>
-            <li><strong>Saber Blitz Case Comp</strong> — 2nd Place</li>
-            <li><strong>Entrance Scholarship</strong> — Academic excellence</li>
-          </ul>
+          <div class="mini-card-row mini-card-row-4">
+            <div class="mini-card">
+              <div class="mini-card-title">Entrepreneurship Pilot</div>
+              <div class="mini-card-desc">Selected for "fast track" specialization</div>
+            </div>
+            <div class="mini-card">
+              <div class="mini-card-title">Moon Patrol Audet Award</div>
+              <div class="mini-card-desc">Excellence in business studies</div>
+            </div>
+            <div class="mini-card">
+              <div class="mini-card-title">Saber Blitz Case Comp</div>
+              <div class="mini-card-desc">2nd Place</div>
+            </div>
+            <div class="mini-card">
+              <div class="mini-card-title">Entrance Scholarship</div>
+              <div class="mini-card-desc">Academic excellence</div>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -771,7 +789,7 @@ details.highlight-item {
 }
 
 details.highlight-item > .highlight-content {
-  padding: 0 1.5rem 1.5rem 1.5rem;
+  padding: 1.25rem 1.5rem 1.5rem 1.5rem;
 }
 
 .highlight-header {
@@ -915,6 +933,59 @@ details[open] > summary .highlight-chevron {
 
 .highlight-content li strong {
   color: var(--text-primary);
+}
+
+.mini-card-row {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.mini-card-row-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.mini-card-row-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+@media (max-width: 640px) {
+  .mini-card-row-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 400px) {
+  .mini-card-row-2,
+  .mini-card-row-4 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.mini-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  padding: 0.9rem;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.mini-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+}
+
+.mini-card-title {
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: var(--text-primary);
+  margin-bottom: 0.35rem;
+  line-height: 1.3;
+}
+
+.mini-card-desc {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
 }
 
 .course-tags {
