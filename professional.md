@@ -201,10 +201,11 @@ title: Professional
       </div>
       <div class="card-content">
         <ul>
-          <li>Reviewed reports of trauma to identify opportunities for victim services and legal intervention</li>
-          <li>Designed novel QA processes using Power Query scripting and authored the role's position manual</li>
-          <li>Conducted qualitative reviews of client files to identify error patterns and improve compliance</li>
-          <li>Designed successor training materials including Excel challenges and writing assignments</li>
+          <li>Wrote a comprehensive manual for the position.</li>
+          <li>Designed five new quality assurance tasks using a combination of qualitative assessment and advanced excel analysis.</li>
+          <li>Achieved over 99% accuracy in quality assurance of critical incident reports.</li>
+          <li>Ran regular progress reports for management in excel.</li>
+          <li>Reviewed reports of trauma and other highly sensitive information to identify opportunities for victim services or legal intervention for children in care.</li>
         </ul>
       </div>
     </div>
@@ -226,10 +227,8 @@ title: Professional
       </div>
       <div class="card-content">
         <ul>
-          <li>Multi-tasked in a fast-paced environment to receive clients and visitors and deliver information about the Public Guardian and Trustee</li>
-          <li>Worked with Assessment and Investigative services to contact case participants</li>
-          <li>Received and categorized mail and office correspondence</li>
-          <li>Collaborated with Case Managers to perform ad hoc administrative duties</li>
+          <li>Welcomed clients and visitors to the Public Guardian and Trustee.</li>
+          <li>Received and categorized mail and office correspondence.</li>
         </ul>
       </div>
     </div>
