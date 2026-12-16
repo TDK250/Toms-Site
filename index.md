@@ -1,634 +1,143 @@
----
-layout: default
-title: Home
----
-
-<section class="hero-section">
-  <div class="hero-content">
-    <div class="profile-coin-wrapper" id="profileCoinWrapper">
-      <div class="profile-coin" id="profileCoin">
-        <div class="profile-face profile-front">
-          <img src="{{ site.baseurl }}/assets/images/Profpic.jpg" alt="Profile Picture" decoding="async" fetchpriority="high">
-        </div>
-        <div class="profile-face profile-back">
-          <img src="{{ site.baseurl }}/assets/images/Profpic.jpg" alt="Profile Picture" decoding="async" fetchpriority="high">
-        </div>
-      </div>
-    </div>
-    <div class="hero-text">
-      <h2>About Me</h2>
-      <p>I'm a law student at Dalhousie University (JD Class of 2029) with a background in business operations, board governance, and public sector quality assurance. Most recently, I worked with the Public Guardian and Trustee of BC to ensure vulnerable youth in government care receive high-quality legal and trust services.</p>
-      
-      <p>Prior to law school, I served as a Board Vice President for a community centre, directed consulting projects, managed fundraising campaigns that raised $87k for brain injury survivors, and represented my peers on the University of Victoria Senate.</p>
-      
-      <p>Outside of law school, I'm passionate about rock climbing, writing, and leveraging technology for social good. Check out my blog to explore my latest thoughts and projects!</p>
-    </div>
-  </div>
-</section>
-
-<section class="interests-section">
-  <h3>What I'm Passionate About</h3>
-  <div class="interests-container">
-    <div class="interests-scroll">
-      
-      <div class="interest-card vulnerable">
-        <span class="interest-icon">🤝</span>
-        <div class="interest-title">Supporting Vulnerable Populations</div>
-        <div class="interest-desc">I've dedicated my career to supporting vulnerable individuals through difficult times.</div>
-      </div>
-
-      <div class="interest-card governance">
-        <span class="interest-icon">⚖️</span>
-        <div class="interest-title">Effective Governance</div>
-        <div class="interest-desc">I believe good leadership and governance are key to the success of any organisation.</div>
-      </div>
-
-      <div class="interest-card technology">
-        <span class="interest-icon">💻</span>
-        <div class="interest-title">Technology for Good</div>
-        <div class="interest-desc">I believe bleeding edge technology can respect user rights. Open, secure, privacy-respecting tech is the way forward.</div>
-      </div>
-
-      <div class="interest-card cultural">
-        <span class="interest-icon">🌍</span>
-        <div class="interest-title">Cultural Literacy</div>
-        <div class="interest-desc">I believe exploring different cultures is important to gain perspective, connections, and new ideas.</div>
-      </div>
-
-      <div class="interest-card financial">
-        <span class="interest-icon">💰</span>
-        <div class="interest-title">Financial Management</div>
-        <div class="interest-desc">From personal to organizational, I believe competent financial management makes everything else easier.</div>
-      </div>
-
-      <div class="interest-card wellness">
-        <span class="interest-icon">🏔️</span>
-        <div class="interest-title">Health and Wellness</div>
-        <div class="interest-desc">Whether rock climbing or getting enough sleep, staying healthy helps us help others.</div>
-      </div>
-
-    </div>
-    <div class="scroll-hint">← Scroll to explore my interests →</div>
-  </div>
-</section>
-
-<section class="highlights-section">
-  <h2>Recent Highlights</h2>
-  <div class="highlights-grid">
-
-    <div class="highlight-card">
-      <h3>Latest Blog Post</h3>
-      {% assign latest_post = site.posts.first %}
-      {% if latest_post %}
-        <h4><a href="{{ latest_post.url }}">{{ latest_post.title }}</a></h4>
-        <p class="highlight-date">{{ latest_post.date | date: "%B %d, %Y" }}</p>
-        <p>{{ latest_post.excerpt | strip_html | truncatewords: 25 }}</p>
-      {% else %}
-        <p class="coming-soon-text">Coming soon: insights on government QA, board governance, and lessons learned from diverse leadership roles.</p>
-      {% endif %}
-    </div>
-
-    <div class="highlight-card">
-      <h3>Current Focus</h3>
-      <h4>JD Candidate (Class of 2029)</h4>
-      <p class="highlight-date">Dalhousie University Schulich School of Law</p>
-      <p>Building on my background in quality assurance and board governance to study law and advocate for vulnerable populations.</p>
-    </div>
-
-    <div class="highlight-card">
-      <h3>Recent Project</h3>
-      <h4><a href="https://tdk250.github.io/track-a-mole/" target="_blank">Track-A-Mole</a></h4>
-      <p>Building a secure, local-first skin health monitoring app with interactive 3D mapping for users of all abilities.</p>
-    </div>
-
-  </div>
-</section>
-
-<style>
-/* Home Page Styles */
-.hero-section {
-  margin-bottom: 3rem;
-}
-
-.hero-content {
-  display: flex;
-  align-items: center;
-  gap: 2rem;
-  flex-wrap: wrap;
-}
-
-.profile-coin-wrapper {
-  perspective: 700px;
-  flex-shrink: 0;
-  width: 208px;
-  height: 208px;
-  cursor: grab;
-  user-select: none;
-}
-
-.profile-coin-wrapper:active {
-  cursor: grabbing;
-}
-
-.profile-coin {
-  width: 208px;
-  height: 208px;
-  position: relative;
-  transform-style: preserve-3d;
-  border-radius: 50%;
-  box-shadow: 0 6px 24px rgba(0,0,0,0.25);
-  transition: box-shadow 0.2s ease;
-  will-change: transform;
-}
-
-.profile-coin:hover {
-  box-shadow: 0 10px 32px rgba(0,0,0,0.35);
-}
-
-.profile-face {
-  position: absolute;
-  inset: 0;
-  border-radius: 50%;
-  backface-visibility: hidden;
-  -webkit-backface-visibility: hidden;
-}
-
-.profile-front {
-  transform: translateZ(1px);
-  overflow: hidden;
-}
-
-.profile-face img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border-radius: 50%;
-  display: block;
-  pointer-events: none;
-}
-
-.profile-back {
-  transform: rotateY(180deg) translateZ(1px);
-  overflow: hidden;
-}
-
-.profile-back img {
-  transform: scaleX(-1);
-}
-
-.hero-text {
-  flex: 1;
-  min-width: 300px;
-}
-
-.hero-text h2 {
-  color: var(--text-primary);
-  margin-bottom: 1rem;
-}
-
-.hero-text p {
-  color: var(--text-primary);
-  line-height: 1.6;
-  margin-bottom: 1rem;
-}
-
-/* Interests Section */
-.interests-section {
-  margin: 3rem 0;
-}
-
-.interests-section h3 {
-  color: var(--text-primary);
-  margin-bottom: 1.5rem;
-  text-align: center;
-}
-
-.interests-container {
-  margin: 2rem 0;
-}
-
-.interests-scroll {
-  display: flex;
-  align-items: stretch;
-  overflow-x: auto;
-  gap: 1rem;
-  padding: 1rem 0;
-  scroll-behavior: smooth;
-  -webkit-overflow-scrolling: touch;
-  cursor: grab;
-}
-
-.interests-scroll::-webkit-scrollbar {
-  height: 6px;
-}
-
-.interests-scroll::-webkit-scrollbar-track {
-  background: var(--bg-secondary);
-  border-radius: 3px;
-}
-
-.interests-scroll::-webkit-scrollbar-thumb {
-  background: var(--accent);
-  border-radius: 3px;
-}
-
-.interests-scroll::-webkit-scrollbar-thumb:hover {
-  background: var(--accent-hover);
-}
-
-.interest-card {
-  width: 200px;
-  min-height: 200px;
-  height: auto;
-  color: white;
-  padding: 1.25rem;
-  border-radius: 12px;
-  text-align: center;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  cursor: pointer;
-  flex-shrink: 0;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  word-wrap: break-word;
-  overflow-wrap: break-word;
-}
-
-.interest-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
-}
-
-.interest-card.vulnerable {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-}
-
-.interest-card.governance {
-  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
-}
-
-.interest-card.technology {
-  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
-}
-
-.interest-card.cultural {
-  background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
-}
-
-.interest-card.financial {
-  background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
-}
-
-.interest-card.wellness {
-  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
-  color: #333;
-}
-
-.interest-icon {
-  font-size: 1.8rem;
-  margin-bottom: 0.5rem;
-  display: block;
-}
-
-.interest-title {
-  font-weight: bold;
-  margin-bottom: 0.5rem;
-  font-size: 0.85rem;
-  line-height: 1.2;
-}
-
-.interest-desc {
-  font-size: 0.75rem;
-  opacity: 0.95;
-  line-height: 1.3;
-}
-
-.scroll-hint {
-  text-align: center;
-  color: var(--text-secondary);
-  font-size: 0.9rem;
-  margin-top: 0.5rem;
-}
-
-.site-description {
-  text-align: center;
-  color: var(--text-secondary);
-  font-size: 1.1rem;
-  max-width: 700px;
-  margin: 2rem auto 0;
-  line-height: 1.6;
-}
-
-/* Highlights Section */
-.highlights-section {
-  margin: 3rem 0;
-}
-
-.highlights-section h2 {
-  color: var(--text-primary);
-  margin-bottom: 2rem;
-  text-align: center;
-}
-
-.highlights-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 2rem;
-}
-
-.highlight-card {
-  background: var(--bg-secondary);
-  border: 1px solid var(--border);
-  border-radius: 0.75rem;
-  padding: 2rem;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.highlight-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 25px var(--shadow-hover);
-}
-
-.highlight-card h3 {
-  color: var(--accent);
-  margin-bottom: 1rem;
-  font-size: 1.1rem;
-}
-
-.highlight-card h4 {
-  color: var(--text-primary);
-  margin-bottom: 0.5rem;
-}
-
-.highlight-card h4 a {
-  color: var(--text-primary);
-  text-decoration: none;
-  transition: color 0.2s ease;
-}
-
-.highlight-card h4 a:hover {
-  color: var(--accent);
-}
-
-.highlight-date {
-  color: var(--text-secondary);
-  font-size: 0.9rem;
-  margin-bottom: 1rem !important;
-  font-style: italic;
-}
-
-.highlight-card p {
-  color: var(--text-secondary);
-  line-height: 1.6;
-  margin-bottom: 0;
-}
-
-.coming-soon-text {
-  color: var(--text-secondary) !important;
-  font-style: italic;
-}
-
-/* Mobile responsive */
-@media (max-width: 768px) {
-  .hero-content {
-    flex-direction: column;
-    text-align: center;
-  }
-  
-  .profile-coin-wrapper,
-  .profile-coin {
-    width: 160px;
-    height: 160px;
-  }
-  
-  .interest-card {
-    width: 180px;
-    min-height: 180px;
-    height: auto;
-    padding: 1rem;
-  }
-  
-  .interest-title {
-    font-size: 0.8rem;
-  }
-  
-  .interest-desc {
-    font-size: 0.7rem;
-  }
-  
-  .highlights-grid {
-    grid-template-columns: 1fr;
-    gap: 1rem;
-  }
-  
-  .highlight-card {
-    padding: 1.5rem;
-  }
-}
-
-@media (max-width: 480px) {
-  .interest-card {
-    width: 160px;
-    min-height: 180px;
-    height: auto;
-    padding: 0.875rem;
-  }
-  
-  .interest-title {
-    font-size: 0.75rem;
-  }
-  
-  .interest-desc {
-    font-size: 0.65rem;
-  }
-}
-
-/* Smooth animations */
-.hero-section,
-.interests-section,
-.highlights-section {
-  animation: fadeInUp 0.6s ease-out;
-}
-
-@keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-</style>
-
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-
-  // Interest card click bounce
-  const interestCards = document.querySelectorAll('.interest-card');
-  interestCards.forEach(card => {
-    card.addEventListener('click', function() {
-      this.style.transform = 'scale(0.95) translateY(-5px)';
-      setTimeout(() => { this.style.transform = ''; }, 150);
-    });
-  });
-
-  // ── 3D coin drag easter egg ──────────────────────────────────────────
-  const wrapper = document.getElementById('profileCoinWrapper');
-  const coin    = document.getElementById('profileCoin');
-  if (!wrapper || !coin) return;
-
-  let rotY       = 0;
-  let isDragging = false;
-  let startX     = 0;
-  let startRotY  = 0;
-  let lastX      = 0;
-  let lastT      = 0;
-  let velocity   = 0;
-  let rafId      = null;
-  let dragDist   = 0;
-
-  function applyRotation(deg) {
-    rotY = deg;
-    coin.style.transform = `rotateY(${deg}deg)`;
-  }
-
-  function startMomentum() {
-    cancelAnimationFrame(rafId);
-    (function loop() {
-      if (Math.abs(velocity) < 0.08) { velocity = 0; return; }
-      velocity *= 0.94;
-      applyRotation(rotY + velocity);
-      rafId = requestAnimationFrame(loop);
-    })();
-  }
-
-  function onDragStart(clientX) {
-    cancelAnimationFrame(rafId);
-    isDragging = true;
-    dragDist   = 0;
-    startX     = clientX;
-    startRotY  = rotY;
-    lastX      = clientX;
-    lastT      = Date.now();
-    velocity   = 0;
-  }
-
-  function onDragMove(clientX) {
-    if (!isDragging) return;
-    const now = Date.now();
-    const dx  = clientX - lastX;
-    const dt  = Math.max(now - lastT, 1);
-    velocity  = (dx / dt) * 14;   // scale to px-per-frame
-    dragDist += Math.abs(clientX - lastX);
-    lastX = clientX;
-    lastT = now;
-    applyRotation(startRotY + (clientX - startX) * 0.55);
-  }
-
-  function onDragEnd() {
-    if (!isDragging) return;
-    isDragging = false;
-    wrapper.style.cursor = 'grab';
-    // If barely moved, treat as click → random spin up to a reasonable limit
-    if (dragDist < 6) {
-      cancelAnimationFrame(rafId);
-      const extraSpins = (Math.floor(Math.random() * 3) + 1) * 360; // 1 to 3 random spins (360, 720, or 1080 deg)
-      const start = rotY;
-      const end   = Math.floor(rotY / 360) * 360 + extraSpins;
-      const totalSpin = end - start;
-      const dur   = 1000 + (totalSpin - 360) * 1.2; // scale duration based on total rotation
-      const t0    = performance.now();
-      (function spin() {
-        const p = Math.min((performance.now() - t0) / dur, 1);
-        // ease-out cubic
-        const ease = 1 - Math.pow(1 - p, 3);
-        applyRotation(start + (end - start) * ease);
-        if (p < 1) requestAnimationFrame(spin);
-        else rotY = end % 360;
-      })();
-    } else {
-      startMomentum();
-    }
-  }
-
-  // Mouse
-  wrapper.addEventListener('mousedown', e => {
-    onDragStart(e.clientX);
-    wrapper.style.cursor = 'grabbing';
-    e.preventDefault();
-  });
-  document.addEventListener('mousemove', e => { if (isDragging) onDragMove(e.clientX); });
-  document.addEventListener('mouseup',   ()  => onDragEnd());
-
-  // Touch
-  wrapper.addEventListener('touchstart', e => {
-    onDragStart(e.touches[0].clientX);
-  }, { passive: true });
-  wrapper.addEventListener('touchmove', e => {
-    onDragMove(e.touches[0].clientX);
-  }, { passive: true });
-  wrapper.addEventListener('touchend', () => onDragEnd());
-
-  // Grab-scroll for interests carousel
-  const interestsScroll = document.querySelector('.interests-scroll');
-  if (interestsScroll) {
-     let isDown = false;
-     let startX = 0;
-     let scrollLeft = 0;
-     let isDragging = false;
-
-     let scrollRafId = null;
-
-    interestsScroll.addEventListener('mousedown', (e) => {
-      if (e.button !== 0 || e.target.closest('a, button, input, select, textarea')) return;
-      isDown = true;
-      isDragging = false;
-      startX = e.pageX - interestsScroll.offsetLeft;
-      scrollLeft = interestsScroll.scrollLeft;
-      interestsScroll.style.cursor = 'grabbing';
-    });
-
-    document.addEventListener('mousemove', (e) => {
-      if (!isDown) return;
-      const x = e.pageX - interestsScroll.offsetLeft;
-      const walk = (x - startX) * 1.2;
-      if (Math.abs(walk) > 5) {
-        isDragging = true;
-        e.preventDefault(); // Stop browser text selection/scrolling
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tom's Resume</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Tom Kerr</h1>
+        <h4>Halifax, Nova Scotia | <a href="mailto:tom@tdkerr.ca">tom@tdkerr.ca</a> | <a href="https://www.linkedin.com/in/tdkerr/">https://www.linkedin.com/in/tdkerr</a></h4>
+    </header>
+
+        <h2>Education</h2>
+        <h3>Juris Doctor - <a href="https://www.dal.ca/faculty/law.html" target="_blank">Dalhousie University Schulich School of Law</a></h3>
+        <p class="meta">2026 - 2029</p>
+
+     <p>Leadership & Activities</p>
+        <ul>
+            <li>VP Finance - Law and Technology Student Society (2026 - 2026)</li>
+            <li>Pro Bono Project: Nova Scotia Legal Aid -  The Nova Scotia Public Trustee: plain language fact sheet (2026 - 2027)</li>
+        </ul>
+
+        <h3>Bachelor of Commerce, Entrepreneurship & Cooperative Education - <a href="https://www.uvic.ca/gustavson/index.php" target="_blank">University of Victoria Gustavson School of Business</a></h3>
+        <p class="meta">2019 - 2023 | 81.4% Average</p>
+        <p>International Exchange</p>
+        <ul>
+            <li><a href="https://en.snu.ac.kr/index.html" target="_blank">Seoul National University</a> (Sep - Dec 2022)</li>
+        </ul>
+
+        <p>Leadership & Activities</p>
+        <ul>
+            <li>Student Senator - Elected Commerce representative. Served on Senate Committee on Appeals (2022 - 2023)</li>
+            <li>UVIC Consulting Group Consulting Director - Project managed three business consulting projects for local organizations (2021 - 2022)</li>
+        </ul>
+
+        <p>Awards & Honours</p>
+        <ul>
+            <li>Moon Patrol Audet Award - Awarded for excellence in entrepreneurial studies</li>
+            <li>Entrance Scholarship - Academic excellence</li>
+            <li>Saber Blitz Case Competition - Second Place</li>
+            <li>Entrepreneurship Pilot - Selected for "fast track" specialization</li>
+        </ul>
+
+        <h2>Professional Experience</h2>
         
-        if (!scrollRafId) {
-          scrollRafId = requestAnimationFrame(() => {
-            interestsScroll.scrollLeft = scrollLeft - walk;
-            scrollRafId = null;
-          });
-        }
-        
-        interestsScroll.style.cursor = 'grabbing';
-        window.getSelection().removeAllRanges();
-      }
-    });
+            <h3>Quality Assurance Specialist - <a href="https://www.trustee.bc.ca/children-youth" target="_blank">Public Guardian and Trustee of BC</a></h3>
+            <p class="meta">Jan 2025 - Jul 2026 | Child and Youth Services | Remote</p>
+            <ul>
+                <li>Reviewed reports of trauma and other highly sensitive information to identify opportunities for victim services or legal intervention for children in care</li>
+                <li>Achieved over 99% accuracy in quality assurance of critical incident reports</li>
+                <li>Wrote a comprehensive training manual for the position</li>
+                <li>Established five new quality assurance processes using advanced Excel analysis and manual spot checks</li>
+                <li>Ran regular progress reports for management in Excel</li>
+            </ul>
 
-    document.addEventListener('mouseup', () => {
-      if (isDown) {
-        isDown = false;
-        interestsScroll.style.cursor = '';
-        if (scrollRafId) {
-          cancelAnimationFrame(scrollRafId);
-          scrollRafId = null;
-        }
-      }
-    });
+            <h3>Administrative Assistant - <a href="https://www.trustee.bc.ca/adults" target="_blank">Public Guardian and Trustee of BC</a></h3>
+            <p class="meta">Apr 2024 - Jan 2025 | Services to Adults | Hybrid</p>
+            <ul>
+                <li>Welcomed clients and visitors to the Public Guardian and Trustee</li>
+                <li>Received and categorized mail and office correspondence</li>
+            </ul>
 
-    interestsScroll.addEventListener('click', (e) => {
-      if (isDragging) {
-        e.preventDefault();
-        e.stopPropagation();
-        isDragging = false;
-      }
-    }, true);
-  }
+            <h3>Social Media Coordinator - <a href="https://www.uvic.ca/coop/explore-programs/business/index.php" target="_blank">University of Victoria Business Co-op and Career Centre</a></h3>
+            <p class="meta">Jun 2023 - Mar 2024 | Casual</p>
+            <ul>
+                <li>Created weekly posts for the organization's LinkedIn page</li>
+            </ul>
 
-});
-</script>
+            <h3>Social Media & Events Co-op Student - <a href="https://www.uvic.ca/coop/explore-programs/business/index.php" target="_blank">University of Victoria Business Co-op and Career Centre</a></h3>
+            <p class="meta">Feb 2023 - Apr 2023 | Co-op</p>
+            <ul>
+                <li>Designed content strategy resulting in 86% increase in followers and 186% increase in engagement</li>
+                <li>Planned "Next Stop Co-op" event for 30+ Commerce students</li>
+            </ul>
+
+            <h3>Board Governance Coordinator - <a href="https://www.vbis.ca/" target="_blank">Victoria Brain Injury Society</a></h3>
+            <p class="meta">Feb 2023 - Apr 2023 | Remote</p>
+            <ul>
+                <li>Wrote a detailed strategic plan which guided the governance of the organization for the subsequent four years</li>
+                <li>Worked closely with the Executive Director and Board President to write and update job and committee descriptions for the board</li>
+                <li>Designed and implemented a new information management system through SharePoint</li>
+            </ul>
+
+            <h3>Special Projects Coordinator - <a href="https://www.vbis.ca/" target="_blank">Victoria Brain Injury Society</a></h3>
+            <p class="meta">May 2021 - Oct 2021 | Co-op</p>
+            <ul>
+                <li>Managed the first annual Toss the Boss event, raising $87,000 for brain injury survivors through P2P fundraising with over 250 attendees from 29 participating companies and 9 sponsors</li>
+                <li>Responsible for budgeting, frequent status reports, equipment procurement, sponsorship solicitation, committee management, contracts, branding, customer support, volunteer coordination, content creation, and marketing</li>
+            </ul>
+
+            <h3>Assistant Site Manager - <a href="https://www.carrhouse.org/" target="_blank">Carr House</a></h3>
+            <p class="meta">Apr 2020 - Feb 2021</p>
+            <ul>
+                <li>Guided tours of the historic site, introducing guests to the life and work of Emily Carr and the historical significance of the house</li>
+                <li>Assessed, documented, and packed object collections</li>
+                <li>Established the organization's online presence and marketing strategy, including website, social media and online shop</li>
+                <li>Redesigned physical gift shop including installing a new POS system</li>
+                <li>Conducted regular security and facility checks</li>
+            </ul>
+
+            <h3>Early Experience</h3>
+            <ul>
+                <li>Construction Worker - <a href="https://www.marcgauthierhomes.com/" target="_blank">Marc Gauthier Homes</a> (Mar 2020 - May 2020)</li>
+                <li>Grocery Stock Clerk - <a href="https://www.thriftyfoods.com/" target="_blank">Thrifty Foods</a> (Nov 2016 - Sep 2019)</li>
+                <li>Newspaper Carrier - <a href="https://vicnews.com/" target="_blank">Victoria News</a> (Aug 2013 - Sep 2016)</li>
+            </ul>
+
+        <h2>Volunteer Experience</h2>
+
+            <h3>Vice President of the Board - <a href="https://www.jamesbaycentre.ca/" target="_blank">James Bay Community School Centre</a></h3>
+            <p class="meta">Nov 2022 - Nov 2023</p>
+            <ul>
+                <li>Filled in for the board president when necessary</li>
+            </ul>
+
+            <h3>Board Member - <a href="https://www.jamesbaycentre.ca/" target="_blank">James Bay Community School Centre</a></h3>
+            <p class="meta">Nov 2020 - Nov 2022</p>
+            <ul>
+                <li>Participated in the creation of a four-year strategic plan</li>
+                <li>Member on the committee for wage grid adjustment</li>
+            </ul>
+
+        <h3>Photographer & Videographer - <a href="https://www.carrhouse.org/" target="_blank">Carr House</a></h3>
+            <p class="meta">Nov 2020 - Feb 2022 | Event-Based</p>
+            <ul>
+                <li>Official photographer for Carr House's first annual pet parade featuring special guest The Honourable Janet Austin, Lieutenant Governor of British Columbia</li>
+                <li>Shot and edited a short film for Victoria's Poet Laureate, John Barton</li>
+            </ul>
+
+        <h2>Scores & Certifications</h2>
+        <div>
+            <div>LSAT Score: 165 (88th Percentile | April 2025)</div>
+            <div>Thriving Non-Profits Certification | 2021</div>
+            <div>Basic First Aid Certification: WorkSafeBC | Valid: 2023-2027</div>
+            <div>Driver's License: Class 5 - ICBC</div>
+        </div>
+
+        <h2>Languages</h2>
+        <div>
+            <div>French: Dual Dogwood Highschool Diploma (Limited Working Proficiency)</div>
+        </div>
